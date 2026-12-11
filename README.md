@@ -2,7 +2,9 @@
 
 ### PRECISION IN CHAOS. STRUCTURE IN BRUTALITY.
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/STATUS-ENGINEERING-A51F25?style=for-the-badge&labelColor=0B0B0B](https://img.shields.io/badge/STATUS-ENGINEERING-A51F25?style=for-the-badge\&labelColor=0B0B0B)" />   \<img src="[https://img.shields.io/badge/ENVIRONMENT-INDUSTRIAL-666666?style=for-the-badge&labelColor=0B0B0B](https://img.shields.io/badge/ENVIRONMENT-INDUSTRIAL-666666?style=for-the-badge\&labelColor=0B0B0B)" />   \<img src="[https://img.shields.io/badge/SIGNAL-DISTORTED-858585?style=for-the-badge&labelColor=0B0B0B](https://img.shields.io/badge/SIGNAL-DISTORTED-858585?style=for-the-badge\&labelColor=0B0B0B)" /> \</p>
+![Engineering](https://img.shields.io/badge/STATUS-ENGINEERING-A51F25?style=for-the-badge&labelColor=0B0B0B)
+![Industrial](https://img.shields.io/badge/ENVIRONMENT-INDUSTRIAL-666666?style=for-the-badge&labelColor=0B0B0B)
+![Signal](https://img.shields.io/badge/SIGNAL-DISTORTED-858585?style=for-the-badge&labelColor=0B0B0B)
 
 ---
 
@@ -22,16 +24,16 @@ Outside the terminal, I'm drawn to industrial metal, technical death metal, prog
 
 ## `02 // THE DISCIPLINES`
 
-| DOMAIN                | INTERESTS                                         |
-| :-------------------- | :------------------------------------------------ |
-| BACKEND ENGINEERING   | APIs, architecture, distributed systems           |
-| SYSTEMS PROGRAMMING   | Memory, processes, concurrency, operating systems |
-| DATABASES             | SQL, data modeling, storage, query execution      |
-| PROGRAMMING LANGUAGES | C, Rust, Zig, Go, JavaScript, TypeScript          |
-| SAP ECOSYSTEM         | S/4HANA, CAP, BTP, integration                    |
-| COMPUTER SCIENCE      | Algorithms, data structures, complexity           |
-| MATHEMATICS           | Logic, algebra, discrete mathematics              |
-| INFRASTRUCTURE        | Linux, networking, containers, automation         |
+| DOMAIN | INTERESTS |
+|:---|:---|
+| BACKEND ENGINEERING | APIs, architecture, distributed systems |
+| SYSTEMS PROGRAMMING | Memory, processes, concurrency, operating systems |
+| DATABASES | SQL, data modeling, storage, query execution |
+| PROGRAMMING LANGUAGES | C, Rust, Zig, Go, JavaScript, TypeScript |
+| SAP ECOSYSTEM | S/4HANA, CAP, BTP, integration |
+| COMPUTER SCIENCE | Algorithms, data structures, complexity |
+| MATHEMATICS | Logic, algebra, discrete mathematics |
+| INFRASTRUCTURE | Linux, networking, containers, automation |
 
 ---
 
@@ -97,7 +99,7 @@ Areas I'm currently exploring and expanding my knowledge in:
 
 ## `06 // THE SOUNDTRACK`
 
-The heavier, the better.
+**THE HEAVIER, THE BETTER.**
 
 Industrial metal. Technical death metal. Progressive death metal. Extreme music.
 
@@ -109,7 +111,7 @@ Industrial metal. Technical death metal. Progressive death metal. Extreme music.
 - Progressive metal
 - Industrial metal
 
-Music is noise. Noise is structure. Structure is mathematics.
+*Music is noise. Noise is structure. Structure is mathematics.*
 
 ---
 
@@ -123,10 +125,8 @@ If you're interested in backend engineering, systems programming, computer scien
 
 ---
 
-\<p align="center">
-&#x20; \<b>FERAMALHEIRA\</b>
-&#x20; \<br/>
-&#x20; \<i>PRECISION IN CHAOS. STRUCTURE IN BRUTALITY.\</i>
-&#x20; \<br/>\<br/>
-&#x20; \<code>THE MACHINE KEEPS RUNNING.\</code>
-\</p>
+**FERAMALHEIRA**
+
+*PRECISION IN CHAOS. STRUCTURE IN BRUTALITY.*
+
+`THE MACHINE KEEPS RUNNING.`
