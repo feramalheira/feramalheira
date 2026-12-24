@@ -1,6 +1,6 @@
 # FERAMALHEIRA
 
-### PRECISION IN CHAOS. STRUCTURE IN BRUTALITY.
+### UNBREAKABLE, INCORRUPTIBLE, UNYIELDING.
 
 ![Engineering](https://img.shields.io/badge/STATUS-ENGINEERING-A51F25?style=for-the-badge&labelColor=0B0B0B)
 ![Industrial](https://img.shields.io/badge/ENVIRONMENT-INDUSTRIAL-666666?style=for-the-badge&labelColor=0B0B0B)
